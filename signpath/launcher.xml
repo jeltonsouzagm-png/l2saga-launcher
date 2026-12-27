@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<artifact-configuration xmlns="http://signpath.io/artifact-configuration/v1">
+  <parameters>
+    <parameter name="version" required="true" />
+  </parameters>
+  <zip-file>
+    <pe-file path="SagaLauncher.exe" product-name="L2 Saga Club Launcher"
+             product-version="${version}" company-name="L2 Saga Club" original-filename="SagaLauncher.exe">
+      <authenticode-sign />
+    </pe-file>
+    <pe-file path="Saga.Updater.dll" product-name="L2 Saga Club Launcher"
+             product-version="${version}" company-name="L2 Saga Club" original-filename="Saga.Updater.dll">
+      <authenticode-sign />
+    </pe-file>
+  </zip-file>
+</artifact-configuration>

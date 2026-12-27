@@ -1,0 +1,47 @@
+﻿L2 SAGA CLUB — PORTABLE LAUNCHER
+
+ENGLISH
+Extract ALL files from this ZIP into the main game folder, alongside system,
+SysTextures, Textures, Animations and the other client folders. Do not put them
+inside system. Close any older launcher before replacing its files.
+
+Open SagaLauncher.exe. It recognizes the client beside it, wherever that folder
+is located. It checks that client and downloads only missing or changed files
+into the same folder. Do not run the executable directly inside the ZIP.
+Keep the other files from this ZIP next to SagaLauncher.exe.
+
+With no adjacent client, the launcher follows its normal folder/download flow.
+Settings > Choose game folder lets you explicitly select another installation.
+Open folder opens the currently selected game folder.
+
+Requires Microsoft .NET Framework 4.6.1 or later (32-bit or 64-bit Windows).
+If needed, install it from Windows Update or the Microsoft website first.
+
+To remove the bundled launcher and client, close the game and use Settings >
+Uninstall launcher and game. Review the exact folder and confirm deletion.
+Everything inside that confirmed folder, including screenshots and settings,
+will be permanently removed. Other copies of the game are not searched.
+Preferences, logs and a temporary uninstall helper may remain in your profile.
+
+PORTUGUÊS
+Extraia TODOS os arquivos deste ZIP na pasta principal do cliente, ao lado de
+system, SysTextures, Textures, Animations e das demais pastas. Não coloque
+dentro de system. Feche qualquer launcher antigo antes de substituir arquivos.
+
+Abra SagaLauncher.exe. Ele reconhece o cliente ao lado, independentemente do
+disco ou nome da pasta. Verifica esse cliente e baixa apenas os arquivos que
+faltam ou mudaram, na mesma pasta. Não execute diretamente de dentro do ZIP.
+Os demais arquivos deste ZIP precisam acompanhar SagaLauncher.exe.
+
+Sem um cliente ao lado, o launcher segue o fluxo normal de pasta e download.
+Configurações > Escolher pasta do jogo permite selecionar outra instalação.
+Abrir pasta abre a pasta do jogo selecionada.
+
+Requer Microsoft .NET Framework 4.6.1 ou superior, no Windows 32 ou 64 bits.
+Se necessário, instale-o primeiro pelo Windows Update ou pelo site da Microsoft.
+
+Para remover o launcher junto com o cliente, feche o jogo e use Configurações >
+Desinstalar launcher e jogo. Confira a pasta exata e confirme a remoção.
+Todo o conteúdo dessa pasta, inclusive capturas de tela e configurações, será
+apagado permanentemente. Outras cópias do jogo não são procuradas.
+Preferências, registros e um auxiliar temporário podem permanecer no perfil.

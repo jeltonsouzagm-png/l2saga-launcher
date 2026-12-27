@@ -1,0 +1,7 @@
+SagaLauncher.exe
+Saga.Updater.dll
+SagaLauncher.exe.config
+Newtonsoft.Json.dll
+THIRD-PARTY-NOTICES.txt
+launcher.ini
+SagaClub-Shield.ico
