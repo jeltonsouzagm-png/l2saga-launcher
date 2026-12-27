@@ -4,10 +4,19 @@
 
 ## People and responsibilities
 
-- Authors and reviewers are the maintainers responsible for the source, build scripts and code reviews.
-- Approvers are the maintainers explicitly authorized to approve each signing request after verifying the release.
-- No production approvers have been designated. Before enrollment, identify these people with actual public profile or team links here, on the home page and on the download page. Require multi-factor authentication for everyone on GitHub and SignPath. Protect the main branch, production environment, and workflow files. Document changes of responsibility.
-- Link this policy and the [Privacy policy](PRIVACY.md) on every download and release page. Add the mandatory provider attribution only when sponsorship is granted. See the [Foundation conditions](https://signpath.org/terms).
+- **Author and committer** — [@jeltonsouzagm-png](https://github.com/jeltonsouzagm-png) maintains the launcher, updater, installer, and build workflows.
+- **Reviewer** — [@jeltonsouzagm-png](https://github.com/jeltonsouzagm-png) reviews changes proposed by external contributors before merging.
+- **Release approver** — [@jeltonsouzagm-png](https://github.com/jeltonsouzagm-png) will review each signing request manually against the source revision, build logs, files and version before approving it. No production signing is active.
+
+This is a single-maintainer project. MFA is required for all project access on GitHub and SignPath. Repository protections and the production environment must be reviewed before enabling signing.
+
+## Signing provider
+
+We are seeking enrollment in the [SignPath Foundation](https://signpath.org/) program. Current [test packages](https://github.com/jeltonsouzagm-png/l2saga-launcher/releases/tag/v1.6.1-preview.1) are unsigned. Only after approval and successful signing will the following attribution apply to signed releases:
+
+> Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
+
+See our [privacy policy](PRIVACY.md) for details about network activity, file access and local data.
 
 ## Scope
 
